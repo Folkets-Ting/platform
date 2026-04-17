@@ -17,6 +17,11 @@ Folkets-Ting er en open-source platform, der forbinder officielle parlamentarisk
 - Et engagementsdrevet medie
 - Et government-tool
 
+## Mission Lock
+
+Projektet må aldrig overtages som suverænt værktøj af staten, en regering, et parti eller en kommerciel aktør.
+projektet er tænkt som en gave til folket, demokratiet og fællesskabet. 
+
 ## Status
 
 Platformen er under aktiv udvikling. Arkitektur og governance er fastlagt. Prototype er næste skridt.
